@@ -19,7 +19,7 @@
 
 Software & AI engineer from **Tunis 🇹🇳**, graduated from **ESPRIT** (top 10% of my class 🎓). I like the moment when machine learning leaves the notebook and meets the real world: a model answering in real time, a dashboard people actually understand, a CI/CD pipeline that stays green (most of the time 😅).
 
-I'm **open to relocation
+I'm open to relocation
 
 ```python
 class Louay:
